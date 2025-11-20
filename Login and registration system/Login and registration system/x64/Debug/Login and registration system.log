@@ -1,0 +1,4 @@
+﻿  mainfile.cpp
+C:\Users\HP\source\repos\Login and registration system\Login and registration system\mainfile.cpp(71,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+C:\Users\HP\source\repos\Login and registration system\Login and registration system\mainfile.cpp(69,1): warning C4715: 'login': not all control paths return a value
+  Login and registration system.vcxproj -> C:\Users\HP\source\repos\Login and registration system\x64\Debug\Login and registration system.exe
